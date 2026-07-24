@@ -124,12 +124,20 @@
     /* CSS ART: PHONE */
     .css-phone-rig { display:flex; align-items:center; gap:4px; }
     .css-phone { width:18px; height:32px; border:2px solid #888; border-radius:4px; background:#000; position:relative; display:flex; justify-content:center; align-items:center;}
-    .css-phone-rec { width:6px; height:6px; background:#ff0033; border-radius:50%; animation: rec-blink 1s infinite;}
+    .css-phone-rec { width:6px; height:6px; background:#ff0033; animation: rec-blink 1s infinite;}
     .css-cable { width: 8px; height: 2px; background:#555; }
     .css-interface { width:12px; height:20px; background:#ff0033; border-radius:2px;}
     @keyframes rec-blink { 0%,100%{opacity:1;} 50%{opacity:0.3;} }
 
-    @media (max-width: 768px) { .grid-2 { grid-template-columns:1fr !important; } }
+    .urban-info-table td { padding:10px 0; border-bottom:1px solid #222; }
+    .urban-info-table tr:last-child td { border:none; }
+    
+    @media (max-width: 768px) { 
+      .grid-2 { grid-template-columns:1fr !important; } 
+      .urban-card { padding: 20px !important; }
+      .urban-title { font-size: 1.8rem !important; }
+      h2[style*="font-size:2.6rem"] { font-size: 2rem !important; }
+    }
   </style>
 </helmet>
 <canvas id="bg-canvas" style="position:fixed; top:0; left:0; z-index:0; width:100vw; height:100vh; display:block; pointer-events:none;"></canvas>
@@ -239,7 +247,7 @@
       <div>
         <h2 class="urban-title" style="font-size:2.6rem;">¿Listo para el perreo?</h2>
         <p class="urban-text" style="margin:0 0 24px 0">Reserva tu fecha ahora y aseguremos una noche verdaderamente inolvidable.</p>
-        <a href="https://wa.me/56912345678?text=Hola%20DJ%20SOUL,%20me%20interesa%20saber%20tus%20valores!" target="_blank" style="display:inline-block; color:#0a0a0a; text-decoration:none; padding:16px 36px; background:#ccff00; font-family:'Permanent Marker', cursive; font-size:1.4rem; box-shadow:6px 6px 0px #ff0033; transition:all .2s ease; border: 3px solid #0a0a0a;" style-hover="transform:translate(-2px,-2px); box-shadow:8px 8px 0px #ff0033;">Solicitar Cotización</a>
+        <a href="https://wa.me/56941670957?text=Hola%20DJ%20SOUL,%20me%20interesa%20saber%20tus%20valores!" target="_blank" style="display:inline-block; color:#0a0a0a; text-decoration:none; padding:16px 36px; background:#ccff00; font-family:'Permanent Marker', cursive; font-size:1.4rem; box-shadow:6px 6px 0px #ff0033; transition:all .2s ease; border: 3px solid #0a0a0a;" style-hover="transform:translate(-2px,-2px); box-shadow:8px 8px 0px #ff0033;">Solicitar Cotización</a>
       </div>
     </div>
   </section>
